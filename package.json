@@ -1,0 +1,10 @@
+{
+  "name": "mcd-chatgpt-oauth-adapter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Private OAuth adapter/proxy for the McDonald's China official MCP server.",
+  "type": "commonjs",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node src/server.js", "test": "node --test" },
+  "dependencies": { "express": "^5.1.0" }
+}
